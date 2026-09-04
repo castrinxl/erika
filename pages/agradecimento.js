@@ -125,7 +125,7 @@ export default function Agradecimento() {
               
               {/* Botão Principal - Entregável */}
               <a 
-                href="https://www.luninhalves.shop/*"
+                href="http://t.me/ErikinhaVip_bot"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block w-full bg-gradient-to-r from-orange-500 to-pink-500 text-white font-bold py-5 px-6 rounded-lg hover:from-orange-600 hover:to-pink-600 transition-all transform hover:scale-105 pulse-animation text-center focus:outline-none focus:ring-4 focus:ring-orange-300 mb-3"
